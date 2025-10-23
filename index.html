@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>lab 7</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="toolbar">
+    <label class="count-label">
+      <input id="countInput" type="number" min="1" max="50" value="1" />
+    </label>
+    <div class="btns">
+      <button data-shape="square" class="btn">Квадрат</button>
+      <button data-shape="triangle" class="btn">Треугольник</button>
+      <button data-shape="circle" class="btn">Круг</button>
+    </div>
+  </header>
+
+  <main id="stage" class="stage" aria-label="Поле для фигур"></main>
+
+  <script src="app.js"></script>
+</body>
+</html>
